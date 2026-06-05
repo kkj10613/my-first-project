@@ -2,6 +2,8 @@ import argparse
 
 
 def greet(name: str = "World") -> str:
+    if not name or not name.strip():
+        name = "World"
     return f"Hello, {name}!"
 
 
